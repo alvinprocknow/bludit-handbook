@@ -1,0 +1,19 @@
+{
+  "name": "bludit-handbook",
+  "displayName": "Bludit Handbook",
+  "description": "Basic snippets for Bludit plugin and theme development.",
+  "version": "0.0.1",
+  "publisher": "alvinprocknow",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": ["Snippets"],
+  "contributes": {
+    "snippets": [
+      {
+        "language": "php",
+        "path": "./snippets/php.json"
+      }
+    ]
+  }
+}

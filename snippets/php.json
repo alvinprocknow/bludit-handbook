@@ -1,0 +1,35 @@
+{
+  "Bludit plugin": {
+    "prefix": "bludit-plugin",
+    "body": [
+      "class plugin${1:Example} extends Plugin",
+      "{",
+      "\tpublic function init()",
+      "\t{",
+      "\t\t\\$this->dbFields = array();",
+      "\t}",
+      "",
+      "\tpublic function siteSidebar()",
+      "\t{",
+      "\t\treturn '${2:Hello from Bludit}';",
+      "\t}",
+      "}",
+      "$0"
+    ],
+    "description": "Basic Bludit plugin with a sidebar hook"
+  },
+  "Bludit theme plugin hook": {
+    "prefix": "bludit-hook",
+    "body": "Theme::plugins('${1:siteBodyBegin}');$0",
+    "description": "Render a Bludit theme plugin hook"
+  },
+  "Bludit theme content loop": {
+    "prefix": "bludit-content",
+    "body": [
+      "foreach (\\$content as \\$page) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Loop over Bludit pages in a theme"
+  }
+}
